@@ -1,0 +1,108 @@
+<?php
+if ($_SERVER["REQUEST_METHOD"]==="POST") {
+    $title=$_POST["title"];
+    $name=$_POST["name"];
+    $genre=$_POST["genre"];
+    $available=$_POST["available"];
+
+    
+}
+
+
+
+
+
+
+?>
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <title>Title</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+        <!-- Bootstrap CSS v5.3.8 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+        />
+    </head>
+
+    <body>
+        <header>
+            <!-- place navbar here -->
+        </header>
+        <main>
+            </div>
+            <h3 class="text-center mt-5">Books</h3>
+            <div
+                class="container shadow rounded smooth col-4"
+            >
+                <form action="" method="post">
+                    <div class="mb-3">
+                        <label for="" class="form-label">Title</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            name="title"
+                            id=""
+                            aria-describedby="helpId"
+                            placeholder=""
+                        />
+                    </div>
+                    <div class="mb-3">
+                        <label for="" class="form-label">Author Name</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            name="name"
+                            id=""
+                            aria-describedby="helpId"
+                            placeholder=""
+                        />
+                    </div><div class="mb-3">
+                        <label for="" class="form-label">Genre</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            name="genre"
+                            id=""
+                            aria-describedby="helpId"
+                            placeholder=""
+                        />
+                    </div><div class="mb-3">
+                        <label for="" class="form-label">Available copies</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            name="avail"
+                            id=""
+                            aria-describedby="helpId"
+                            placeholder=""
+                        />
+                    </div>
+                    <button
+                        type="submit"
+                        class="btn btn-primary"
+                    >
+                        Submit
+                    </button>
+                    
+                </form>
+            </div>
+
+        </main>
+        <footer>
+            <!-- place footer here -->
+        </footer>
+        <!-- Bootstrap JavaScript Bundle (includes Popper) -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>
